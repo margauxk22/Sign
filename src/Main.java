@@ -26,6 +26,7 @@ public class Main {
         Sign sign4 = new Sign("", 4);
         x = sign4.numberOfLines();
         System.out.println(x);
+
         str = sign4.getLines();
 
         System.out.println(str);
